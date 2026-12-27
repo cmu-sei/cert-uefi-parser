@@ -85,8 +85,8 @@ def process_file(filename: str, args: argparse.Namespace) -> bool:
             result.report()
 
     # This code is half baked.  It needs to be invoked per file because it catalogs the
-    # existence of the guid in the file.  But in it's current form it's incompatible with
-    # multiple file parameters on the same invocaiton of the program.  It's also unclear
+    # existence of the guid in the file.  But in its current form it's incompatible with
+    # multiple file parameters on the same invocation of the program.  It's also unclear
     # how it interacts with other modes of operation like extract, etc.
     #if args.updatedb:
     #    update_database(filename)
@@ -169,7 +169,7 @@ def cert_uefi_parser() -> None:
 
     try:
         succeeded = process_file(args.file, args)
-        # Continue processing the next file, even if this one failed, but remeber thet
+        # Continue processing the next file, even if this one failed, but remember that
         # there were failures for when we exit.
         if not succeeded:
             sys.exit(1)

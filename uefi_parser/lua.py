@@ -136,7 +136,7 @@ class LuaScript(FirmwareStructure):
         "version" / Int8ul,  # e.g. 0x52 (high nybble = major, low nybble = minor)
         "format" / Int8ul,  # 0 = official
         "endianness" / Int8ul,  # 1 = little
-        # If we end up encountering otehr Lua formats
+        # If we end up encountering other Lua formats
         "size_int" / Const(4, Int8ul),
         "size_size_t" / Const(8, Int8ul),
         "size_insn" / Const(4, Int8ul),

@@ -24,7 +24,7 @@
 #
 # DM25-1401
 """
-Some assistsance for mypy.
+Some assistance for mypy.
 """
 
 import functools

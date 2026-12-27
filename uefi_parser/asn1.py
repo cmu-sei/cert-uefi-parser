@@ -113,7 +113,7 @@ class X509_Signature(FakeFirmwareStructure):
         self.signature_algorithm = signer["signature_algorithm"]['algorithm'].native
         self.issuer = None
         sid = signer["sid"].chosen
-        # There's a second alternative call Subject key indentifier that's not handled.
+        # There's a second alternative called Subject key identifier that's not handled.
         if isinstance(sid, IssuerAndSerialNumber):
             self.issuer = str(sid["issuer"].human_friendly)
             self.serial = int(sid["serial_number"])
